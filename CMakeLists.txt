@@ -1,0 +1,12 @@
+cmake_minimum_required(VERSION 4.1)
+project(C__Executable)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_compile_options(-finput-charset=UTF-8 -fexec-charset=UTF-8)
+
+add_executable(phase2_01 phase2_memory/01_pointer_basics.cpp)
+add_executable(phase2_02 phase2_memory/02_heap_new_delete.cpp)
+add_executable(phase2_03 phase2_memory/03_pointer_array.cpp)
+add_executable(phase2_04 phase2_memory/04_reference_vs_pointer.cpp)
+add_executable(phase2_05 phase2_memory/05_smart_pointer.cpp)
