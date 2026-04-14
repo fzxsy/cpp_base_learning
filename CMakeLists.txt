@@ -20,5 +20,7 @@ add_executable(phase3_02 phase3_STL/02_file_io.cpp
                          phase1_oop/pid_controller.h)
 add_executable(phase3_03 phase3_STL/03_algorithms.cpp
                          phase1_oop/pid_controller.cpp
-                         phase1_oop/pid_controller.h
-                         phase3_STL/03_algorithms.cpp)
+                         phase1_oop/pid_controller.h)
+add_executable(phase3_04 phase3_STL/04_map.cpp
+                         phase1_oop/pid_controller.cpp
+                         phase1_oop/pid_controller.h)
