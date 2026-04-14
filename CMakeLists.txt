@@ -27,3 +27,5 @@ add_executable(phase3_04 phase3_STL/04_map.cpp
 add_executable(phase3_05 phase3_STL/05_exceptions.cpp
                          phase1_oop/pid_controller.h
                          phase1_oop/pid_controller.cpp)
+add_executable(phase3_06
+        phase3_STL/06_templates.cpp)
